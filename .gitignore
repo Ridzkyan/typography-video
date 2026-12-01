@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.wav
+.DS_Store
+Thumbs.db
+outputs/previews/f_*.png
